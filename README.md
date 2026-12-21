@@ -30,12 +30,6 @@ VirtualBattery is a **simulator**. It is a closed-source, native Intel & Apple S
   <img src="virtaulmenubarpop.png" alt="VirtualBattery alternate menu bar popover" width="500">
 </p>
 
-## Discover VirtualBattery
-
-<a href="https://sitepatent.com/?utm_source=partner-site&utm_medium=badge" target="_blank" rel="nofollow noopener noreferrer">
-  <img src="https://sitepatent.com/api/badge?style=classic" alt="Listed on SitePatent" height="54" />
-</a>
-
 ## Beta Cycle
 
 VirtualBattery is in beta 2.0(up to 5.0). The source code will be published after the beta cycle. Until then, this repository holds only the downloads, the safety notes, and the license.
