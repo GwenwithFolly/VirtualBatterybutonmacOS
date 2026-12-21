@@ -73,6 +73,14 @@ If macOS still blocks it, open **System Settings → Privacy & Security**, scrol
 - macOS 26.7.3 Tahoe & macOS 27.1 rest untested (macOS 15 is not our target at least not with UI)
 - Built for Intel (x86_64) Macs and Apple Silicon Macs. (if not, please report it in this repo.)
 
+## Generative-AI usage
+
+- I did indeed used AI for the heavy stuff. But I was making sure everything works every single time to provide no-issue experience.
+
+## Data collection
+
+- The app does not have a remote logging system that I can monitor from my own Mac. The Diagnostics section is entirely local, and diagnostic files must be manually submitted through an issue in this repository.
+
 ## License
 
 Closed source. All rights reserved. See `LICENSE` in this repository.
