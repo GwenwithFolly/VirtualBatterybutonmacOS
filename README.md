@@ -75,7 +75,7 @@ If macOS still blocks it, open **System Settings → Privacy & Security**, scrol
 
 ## Generative-AI usage
 
-- I did indeed used AI for the heavy stuff. But I was making sure everything works every single time to provide no-issue experience.
+- I did indeed used AI for the heavy stuff(Parts I couldn't figure out to code I'm not advanced). But I was making sure everything works every single time to provide no-issue experience.
 
 ## Data collection
 
