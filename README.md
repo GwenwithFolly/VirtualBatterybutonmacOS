@@ -32,7 +32,7 @@ VirtualBattery is a **simulator**. It is a closed-source, native Intel & Apple S
 
 ## Beta Cycle
 
-VirtualBattery is in beta 2.0(up to 5.0). The source code will be published after the beta cycle. Until then, this repository holds only the downloads, the safety notes, and the license.
+VirtualBattery is in beta 3.0(up to 5.0). The source code will be published after the beta cycle. Until then, this repository holds only the downloads, the safety notes, and the license.
 
 ## Download and install
 
