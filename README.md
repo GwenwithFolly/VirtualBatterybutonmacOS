@@ -15,7 +15,7 @@ VirtualBattery is a **simulator**. It is a closed-source, native Intel & Apple S
 ### Main Application (beta.2 unreleased, still undergoing polishing)
 
 <p align="center">
-  <img src="virtualbattery.png" alt="VirtualBattery main application" width="750">
+  <img src="virtualababa.png" alt="VirtualBattery main application" width="750">
 </p>
 
 ### Default Popover View
