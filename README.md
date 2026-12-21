@@ -12,7 +12,7 @@ VirtualBattery is a **simulator**. It is a closed-source, native Intel & Apple S
 
 > **Important:** These screenshots were captured on Golden Gate M3 MacBook Pro. This is not the default application experience. Your installation will retain its own macOS appearance and interface (Tahoe is the focus target under Golden Gate.)
 > 
-### Main Application (beta.2 unreleased, still undergoing polishing)
+### Main Application (beta.2 released)
 
 <p align="center">
   <img src="virtualababa.png" alt="VirtualBattery main application" width="750">
